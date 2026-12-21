@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0F5132"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 192v-40a24 24 0 0 1 24-24h40"/>
+    <path d="M320 128h40a24 24 0 0 1 24 24v40"/>
+    <path d="M384 320v40a24 24 0 0 1-24 24h-40"/>
+    <path d="M192 384h-40a24 24 0 0 1-24-24v-40"/>
+  </g>
+  <text x="256" y="294" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="136" font-weight="700" fill="#FFFFFF" letter-spacing="-4">3Z</text>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "3ZAM",
+  "description": "Identify any product from an uploaded photo with bilingual Arabic and English names, descriptions, usage guides, estimated prices, and availability in your selected country.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
